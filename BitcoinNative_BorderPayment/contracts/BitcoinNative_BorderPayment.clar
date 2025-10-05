@@ -266,7 +266,6 @@
         (ok true)
     )
 )
-
 ;; Refund payment (sender cancels if still locked)
 (define-public (refund-payment (payment-id uint))
     (let
