@@ -293,7 +293,6 @@
         (ok true)
     )
 )
-
 ;; Dispute a payment
 (define-public (dispute-payment (payment-id uint) (reason (string-utf8 256)))
     (let
