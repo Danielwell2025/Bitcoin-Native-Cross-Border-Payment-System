@@ -327,7 +327,6 @@
 )
 
 ;; Oracle Functions
-
 ;; Add trusted oracle (owner only)
 (define-public (add-oracle (oracle principal))
     (begin
