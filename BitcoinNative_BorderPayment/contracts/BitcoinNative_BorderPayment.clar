@@ -236,7 +236,6 @@
         (ok payment-id)
     )
 )
-
 ;; Complete payment (recipient claims funds)
 (define-public (complete-payment (payment-id uint))
     (let
