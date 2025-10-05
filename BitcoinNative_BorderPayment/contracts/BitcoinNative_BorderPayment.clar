@@ -150,7 +150,6 @@
 )
 
 ;; Public Functions
-
 ;; Update timestamp (can be called by anyone or automated)
 (define-public (update-timestamp (new-timestamp uint))
     (begin
