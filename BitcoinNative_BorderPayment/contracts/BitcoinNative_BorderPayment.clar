@@ -184,7 +184,6 @@
         (ok true)
     )
 )
-
 ;; Create a new cross-border payment
 (define-public (create-payment 
     (recipient principal)
